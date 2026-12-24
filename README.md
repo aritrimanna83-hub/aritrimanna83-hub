@@ -11,10 +11,10 @@ I am a B.Tech student specializing in Computer Science and Engineering (AI & ML)
 ## ABOUT ME
 
 - 🎓 Pursuing B.Tech in CSE (AI & ML).
-- 💻 Interested in Software Development and Problem Solving.
-- 🚀 Building practical projects and collaborative applications.
-- 📚 Continuously learning and improving my programming skills.
-- 🤝 Interested in teamwork, innovation and real-world challenges.
+-  Interested in Software Development and Problem Solving.
+-  Building practical projects and collaborative applications.
+-  Continuously learning and improving my programming skills.
+-  Interested in teamwork, innovation and real-world challenges.
 
 ---
 
