@@ -30,7 +30,7 @@ HTML | CSS | JavaScript | React.js | Node.js | Express.js
 
 **Database**
 
-MongoDB | MySQL | Firebase
+MongoDB | MySQL | 
 
 **AI & Data Analytics**
 
@@ -96,7 +96,7 @@ A collaborative platform addressing food waste by connecting food donors, NGOs a
 ## CONNECT WITH ME
 
 - GitHub: [Aritri Manna](https://github.com/aritrimanna83-hub)
-- LinkedIn: [Add your LinkedIn profile URL here]
+- LinkedIn: [Aritri Manna](https://www.linkedin.com/in/aritrimanna2910)
 
 ---
 
