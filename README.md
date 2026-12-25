@@ -69,7 +69,7 @@ An AI-powered career guidance platform.
 
 [View Repository](https://github.com/aritrimanna83-hub/CareerLens)
 
-### 3. Lab Site
+### 3. Love Site
 
 My web development project.
 
